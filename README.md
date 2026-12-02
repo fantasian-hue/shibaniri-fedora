@@ -2,7 +2,7 @@ sudo dnf install niri
 
 sudo dnf group install multimedia
 
-dconf write /org/gnome/desktop/interface/color-scheme '"prefer-dark"'
+dconf write /org/gnome/desktop/interface/color-scheme '"prefer-light"'
 
 # firefox
 * sudo dnf config-manager addrepo --id=mozilla --set=baseurl=https://packages.mozilla.org/rpm/firefox --set=gpgkey=https://packages.mozilla.org/rpm/firefox/signing-key.gpg --set=gpgcheck=1 --set=repo_gpgcheck=0 --set=priority=10
