@@ -23,7 +23,7 @@ dconf write /org/gnome/desktop/interface/color-scheme '"prefer-dark"'
 https://docs.fedoraproject.org/en-US/gaming/drivers/
 
 # installs
-sudo dnf thunar mate-polkit nautilus git playerctl pamixer pulseaudio-utils ripgrep input-remapper plasma-browser-integration lm_sensors sysstat cava feh mpv rsync swaybg qbittorrent fastfetch ffmpegthumbnailer snes9x-gtk ly audit2search kernel-modules-extra gparted
+sudo dnf thunar mate-polkit nautilus git playerctl pamixer pulseaudio-utils ripgrep input-remapper plasma-browser-integration lm_sensors sysstat cava feh mpv rsync swaybg qbittorrent fastfetch ffmpegthumbnailer snes9x-gtk ly audit2search kernel-modules-extra gparted cage
  
 # eww
 * https://elkowar.github.io/eww/
@@ -75,3 +75,6 @@ sudo dnf install gtklock swayidle
 * find UUID
 * sudo nano /etc/fstab/
 * add UUID="UUID found in lsblk -f" /mnt/ ntfs or ext4 defaults 0 2
+
+# debug GTK apps
+* GTK_DEBUG=interactive GTK_INSPECTOR_DISPLAY=$WAYLAND_DISPLAY cage -- faugus-launcher
