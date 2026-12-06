@@ -64,9 +64,6 @@ tclass=process permissive=0
 * changed font to "cp865-8x14", terminal fonts for fedora stored in /usr/lib/kbd/consolefonts/
 * sudo nano /etc/ly/config.ini
 
-# todo
-sudo dnf install gtklock swayidle
-
 # notes
 * must turn autostart on for input-remapper
 
