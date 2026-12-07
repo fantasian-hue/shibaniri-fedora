@@ -75,3 +75,6 @@ tclass=process permissive=0
 
 # debug GTK apps
 * GTK_DEBUG=interactive GTK_INSPECTOR_DISPLAY=$WAYLAND_DISPLAY cage -- faugus-launcher
+
+# change hostname
+* sudo hostnamectl set-hostname --static fantasian
