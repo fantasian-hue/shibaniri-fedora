@@ -21,6 +21,10 @@ dconf write /org/gnome/desktop/interface/color-scheme '"prefer-light"'
 
 # nvidia
 https://docs.fedoraproject.org/en-US/gaming/drivers/
+* sudo nano /usr/lib/modprobe.d/nvidia-power-management.conf
+* uncomment modifications and save
+* sudo dracut --force
+* sudo reboot
 
 # installs
 sudo dnf thunar mate-polkit nautilus git playerctl pamixer pulseaudio-utils ripgrep input-remapper plasma-browser-integration lm_sensors sysstat cava feh mpv rsync swaybg qbittorrent fastfetch ffmpegthumbnailer snes9x-gtk ly audit2search kernel-modules-extra gparted cage
